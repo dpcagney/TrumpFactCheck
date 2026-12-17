@@ -15,6 +15,32 @@
 
 const FACT_CHECKS = [
   {
+    "id": "good-pretti-domestic-terrorism-2026",
+    "claim": "Renee Good and Alex Pretti — two people killed by federal immigration agents in Minneapolis — had committed “acts of domestic terrorism.”",
+    "topic": "Executive Power",
+    "verdict": "false",
+    "summary": "After federal immigration agents shot and killed two people in Minneapolis in January 2026 — Renee Good, 37, an unarmed mother of three, on Jan. 7, and Alex Pretti, 37, an ICU nurse, on Jan. 24 — Trump administration officials rushed to brand both as domestic terrorists. Homeland Security Secretary Kristi Noem said Good's killing “was an act of domestic terrorism”; Vice President JD Vance and White House adviser Stephen Miller echoed the charge, with Miller calling Pretti — who was filming agents — a would-be “assassin.” In December, PolitiFact named the accusation its 2026 “Lie of the Year,” the label it reserves for the year's most consequential falsehood. Video from multiple angles showed Good's SUV moving away from the agent who shot her, and Pretti, who had a holstered, legally registered gun he never reached for, was shot after raising only a phone. Both deaths were ruled homicides; a Border Patrol agent was later charged with Pretti's murder. (President Trump himself largely avoided the “terrorist” label.)",
+    "sources": [
+      {
+        "name": "PolitiFact — Trump officials accusing Renee Good, Alex Pretti of 'domestic terrorism' is the 2026 Lie of the Year (Dec 14, 2026)",
+        "url": "https://www.politifact.com/article/2026/dec/14/domestic-terrorist-renee-good-pretti-miller-noem/"
+      }
+    ],
+    "rhyme": {
+      "president": "Herbert Hoover",
+      "year": "1932",
+      "title": "The Bonus Army branded “Communists and criminals”",
+      "text": "A government that brands the people it has harmed as dangerous subversives — to justify the force used against them — is repeating one of the uglier reflexes in American history. In the summer of 1932, tens of thousands of World War I veterans, the “Bonus Army,” camped in Washington to demand early payment of a promised service bonus. President Herbert Hoover ordered the Army to clear them; troops under Gen. Douglas MacArthur drove the veterans and their families out with cavalry, tanks and tear gas and burned their camp, and in the violence two veterans were killed and an infant later died. To justify the rout, Hoover's administration cast the marchers as shot through with “criminal, Communist, and nonveteran elements,” and MacArthur called the march an attempted insurrection — though they were overwhelmingly genuine veterans. The smear didn't hold: revulsion at the spectacle helped doom Hoover's re-election that fall, and in 1936 Congress paid the veterans their bonus.",
+      "source": {
+        "name": "Wikipedia — Bonus Army",
+        "url": "https://en.wikipedia.org/wiki/Bonus_Army"
+      }
+    },
+    "date": "2026-01-07",
+    "dateText": "Jan 2026",
+    "added": "2026-12-17"
+  },
+  {
     "id": "only-president-donate-salary-2026",
     "claim": "I'm the only president who gives up his salary — “every other president took their salary.”",
     "topic": "Personal Mythology",
